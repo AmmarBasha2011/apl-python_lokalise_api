@@ -1,0 +1,20 @@
+{
+  "name": "python_lokalise_api",
+  "package": "python-lokalise-api",
+  "version": "1.0.0",
+  "title": "مكتبة python_lokalise_api — مكتبة lokalise للغة APL للغة APL",
+  "description": "مكتبة lokalise للغة APL. كلمات عربية للغة APL تلف حزمة lokalise.",
+  "entry": "python_lokalise_api_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-lokalise-api"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_lokalise_api"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_lokalise_api"
+}
